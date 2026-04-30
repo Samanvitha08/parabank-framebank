@@ -31,8 +31,8 @@ public class RegisterPage extends BasePage {
 
         driver.findElement(registerLink).click();
 
-        driver.findElement(firstName).sendKeys("Hema");
-        driver.findElement(lastName).sendKeys("K");
+        driver.findElement(firstName).sendKeys("Samanvitha");
+        driver.findElement(lastName).sendKeys("Nadella");
         driver.findElement(address).sendKeys("Test Street");
         driver.findElement(city).sendKeys("Vijayawada");
         driver.findElement(state).sendKeys("AP");
